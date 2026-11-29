@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MilderBronze/lcprbs/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Shortest Path
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MilderBronze/lcprbs/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 ## Greedy
 |  |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MilderBronze/lcprbs/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+## Two Pointers
+|  |
+| ------- |
+| [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 <!---LeetCode Topics End-->
