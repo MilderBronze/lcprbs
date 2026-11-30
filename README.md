@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/MilderBronze/lcprbs/tree/master/0152-maximum-product-subarray) |
 | [0778-swim-in-rising-water](https://github.com/MilderBronze/lcprbs/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/MilderBronze/lcprbs/tree/master/1631-path-with-minimum-effort) |
 ## Binary Search
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/MilderBronze/lcprbs/tree/master/0152-maximum-product-subarray) |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MilderBronze/lcprbs/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Shortest Path
