@@ -5,11 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/MilderBronze/lcprbs/tree/master/0152-maximum-product-subarray) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/MilderBronze/lcprbs/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0778-swim-in-rising-water](https://github.com/MilderBronze/lcprbs/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/MilderBronze/lcprbs/tree/master/1631-path-with-minimum-effort) |
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/MilderBronze/lcprbs/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0778-swim-in-rising-water](https://github.com/MilderBronze/lcprbs/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/MilderBronze/lcprbs/tree/master/1631-path-with-minimum-effort) |
 ## Depth-First Search
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/MilderBronze/lcprbs/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 ## Stack
 |  |
