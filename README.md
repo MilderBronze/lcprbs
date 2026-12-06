@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MilderBronze/lcprbs/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MilderBronze/lcprbs/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -101,4 +102,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MilderBronze/lcprbs/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MilderBronze/lcprbs/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
