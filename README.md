@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MilderBronze/lcprbs/tree/master/0015-3sum) |
 | [0152-maximum-product-subarray](https://github.com/MilderBronze/lcprbs/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MilderBronze/lcprbs/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0494-target-sum](https://github.com/MilderBronze/lcprbs/tree/master/0494-target-sum) |
 | [0778-swim-in-rising-water](https://github.com/MilderBronze/lcprbs/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/MilderBronze/lcprbs/tree/master/1631-path-with-minimum-effort) |
 ## Binary Search
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0494-target-sum](https://github.com/MilderBronze/lcprbs/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/MilderBronze/lcprbs/tree/master/0797-all-paths-from-source-to-target) |
 ## Graph Theory
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/MilderBronze/lcprbs/tree/master/0152-maximum-product-subarray) |
+| [0494-target-sum](https://github.com/MilderBronze/lcprbs/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MilderBronze/lcprbs/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/MilderBronze/lcprbs/tree/master/1143-longest-common-subsequence) |
@@ -131,4 +134,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/MilderBronze/lcprbs/tree/master/1143-longest-common-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/MilderBronze/lcprbs/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/MilderBronze/lcprbs/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
