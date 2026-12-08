@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/MilderBronze/lcprbs/tree/master/0152-maximum-product-subarray) |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MilderBronze/lcprbs/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1143-longest-common-subsequence](https://github.com/MilderBronze/lcprbs/tree/master/1143-longest-common-subsequence) |
 ## Shortest Path
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0567-permutation-in-string](https://github.com/MilderBronze/lcprbs/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/MilderBronze/lcprbs/tree/master/0647-palindromic-substrings) |
+| [1143-longest-common-subsequence](https://github.com/MilderBronze/lcprbs/tree/master/1143-longest-common-subsequence) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MilderBronze/lcprbs/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MilderBronze/lcprbs/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
@@ -125,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/MilderBronze/lcprbs/tree/master/0567-permutation-in-string) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/MilderBronze/lcprbs/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
